@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/monsters-rolodex/static/css/main.737b57cd.css",
+    "main.js": "/monsters-rolodex/static/js/main.6211f865.js",
+    "static/js/453.79d50e5c.chunk.js": "/monsters-rolodex/static/js/453.79d50e5c.chunk.js",
+    "index.html": "/monsters-rolodex/index.html",
+    "main.737b57cd.css.map": "/monsters-rolodex/static/css/main.737b57cd.css.map",
+    "main.6211f865.js.map": "/monsters-rolodex/static/js/main.6211f865.js.map",
+    "453.79d50e5c.chunk.js.map": "/monsters-rolodex/static/js/453.79d50e5c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.737b57cd.css",
+    "static/js/main.6211f865.js"
+  ]
+}
